@@ -64,7 +64,7 @@ export const siteConfig = {
 
   ussd: {
     /** The one place the short-code is defined. Shared in the pilot, dedicated at scale. */
-    code: "*746#",
+    code: "*347*206#",
     kind: "shared" as "shared" | "dedicated",
   },
 
