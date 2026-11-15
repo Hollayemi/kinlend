@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import type { MediaSlot } from "@/config/site";
@@ -25,6 +25,8 @@ export function PageHero({
   lede,
   photo,
   tone = "pri",
+  crumbs,
+  compact = false,
   children,
 }: {
   eyebrow: string;
@@ -33,8 +35,13 @@ export function PageHero({
   lede: string;
   photo: MediaSlot;
   tone?: keyof typeof wash;
+  /** Breadcrumb trail after "Home". The last item is the current page. Defaults to the eyebrow. */
+  crumbs?: { label: string; href?: string }[];
+  /** Smaller headline, for long titles such as articles. */
+  compact?: boolean;
   children?: ReactNode;
 }) {
+  const trail = crumbs ?? [{ label: eyebrow }];
   return (
     <section className="relative isolate overflow-hidden text-white">
       <div aria-hidden className="absolute inset-0 -z-10 bg-neu-900">
@@ -44,13 +51,22 @@ export function PageHero({
       </div>
 
       <Container className="relative pb-16 pt-32 lg:pb-24 lg:pt-44">
-        <nav aria-label="Breadcrumb" className="animate-fade-up text-sm text-white/70 hidden md:block">
-          <ol className="flex items-center gap-1.5">
+        <nav aria-label="Breadcrumb" className="animate-fade-up text-sm text-white/70">
+          <ol className="flex flex-wrap items-center gap-1.5">
             <li>
               <Link href="/" className="hover:text-white">Home</Link>
             </li>
-            <ChevronRight aria-hidden className="h-3.5 w-3.5" />
-            <li aria-current="page" className="text-white">{eyebrow}</li>
+            {trail.map((c, i) => {
+              const last = i === trail.length - 1;
+              return (
+                <Fragment key={c.label}>
+                  <ChevronRight aria-hidden className="h-3.5 w-3.5" />
+                  <li aria-current={last ? "page" : undefined} className={last ? "text-white" : undefined}>
+                    {c.href && !last ? <Link href={c.href} className="hover:text-white">{c.label}</Link> : c.label}
+                  </li>
+                </Fragment>
+              );
+            })}
           </ol>
         </nav>
 
@@ -62,7 +78,7 @@ export function PageHero({
           emphasis={emphasis}
           emphasisClassName="text-acc-300"
           delay={100}
-          className="mt-4 max-w-3xl text-[2.5rem] font-extrabold leading-[1.05] sm:text-[3.4rem] lg:text-[4rem]"
+          className={compact ? "mt-4 max-w-3xl text-[2rem] font-extrabold leading-[1.08] sm:text-[2.75rem] lg:text-[3.25rem]" : "mt-4 max-w-3xl text-[2.5rem] font-extrabold leading-[1.05] sm:text-[3.4rem] lg:text-[4rem]"}
         />
         <p className="mt-6 max-w-xl animate-fade-up text-[1.1875rem] leading-relaxed text-white/85" style={{ animationDelay: "520ms" }}>
           {lede}

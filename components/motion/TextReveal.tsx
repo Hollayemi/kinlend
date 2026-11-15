@@ -28,7 +28,7 @@ export function TextReveal({
 }) {
   const words = text.split(" ");
   const clean = (w: string) => w.replace(/[.,!?;:]/g, "").toLowerCase();
-  const marked = emphasis.map((w) => w.toLowerCase());
+  const marked = emphasis.map(clean);
 
   return (
     <Tag className={className} aria-label={text}>

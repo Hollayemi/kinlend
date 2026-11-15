@@ -36,21 +36,27 @@ const px = (path: string, w = 1600) => `https://images.pexels.com/photos/${path}
 const STOCK = "Stock photo (Pexels). Replace with KINLEND photography.";
 
 export const photos = {
-  kinMaster: { src: "/images/kinmaster.jpeg", alt: "A cheerful KinMaster in a traditional setting", brief: STOCK },
   marketJos: { src: px("33624055/pexels-photo-33624055/free-photo-of-vibrant-african-market-scene-in-jos-nigeria.jpeg"), alt: "A vibrant open-air market in Jos, Nigeria", brief: STOCK },
-  marketPakuro: { src: px("10974435/pexels-photo-10974435.jpeg"), alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
-  marketAbuja: { src: px("13583431/pexels-photo-13583431.jpeg"), alt: "A colourful vegetable stall and its vendor in Abuja, Nigeria", brief: STOCK },
-  marketOgun: { src: px("17691084/pexels-photo-17691084/free-photo-of-market-vendor-of-tomatoes.jpeg"), alt: "A cheerful vendor selling fresh peppers at a market in Ogun State, Nigeria", brief: STOCK },
-  marketPortHarcourt: { src: px("20432829/pexels-photo-20432829/free-photo-of-woman-selling-vegetables-on-a-food-market.jpeg"), alt: "A lively vegetable market in Port Harcourt, Nigeria", brief: STOCK },
-  tailorWorkshop: { src: px("33078826/pexels-photo-33078826/free-photo-of-tailor-meticulously-crafting-garments-in-workshop.jpeg"), alt: "A tailor crafting garments in a workshop", brief: STOCK },
-  tailorMachine: { src: px("33078827/pexels-photo-33078827/free-photo-of-tailor-working-diligently-at-sewing-machine.jpeg"), alt: "A tailor working at a sewing machine", brief: STOCK },
-  farmerJos: { src: px("35175417/pexels-photo-35175417/free-photo-of-african-farmer-working-in-wheat-field-under-blue-sky.jpeg"), alt: "A farmer tending a ripe wheat field near Jos, Nigeria", brief: STOCK },
-  ruralWoman: { src: px("3316340/pexels-photo-3316340.jpeg"), alt: "A smiling woman in rural Nigeria with a lush green background", brief: STOCK },
+  kinmaster: { src: "/images/kinmaster.jpeg", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
+  marketPakuro: { src: "/images/trader1.webp", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
+  marketAbuja: { src: "/images/trader2.webp", alt: "A colourful vegetable stall and its vendor in Abuja, Nigeria", brief: STOCK },
+  marketOgun: { src: "/images/kinlend6.jpeg", alt: "A cheerful vendor selling fresh peppers at a market in Ogun State, Nigeria", brief: STOCK },
+  marketPortHarcourt: { src: "/images/kinlend4.jpeg", alt: "A lively vegetable market in Port Harcourt, Nigeria", brief: STOCK },
+  tailorWorkshop: { src: "/images/showmaker.jpg", alt: "A tailor crafting garments in a workshop", brief: STOCK },
+  tailorMachine: { src: "/images/trader3.webp", alt: "A tailor working at a sewing machine", brief: STOCK },
+  farmerJos: { src: "/images/farmer.jpeg", alt: "A farmer tending a ripe wheat field near Jos, Nigeria", brief: STOCK },
+  ruralWoman: { src: "/images/rural1.webp", alt: "A smiling woman in rural Nigeria with a lush green background", brief: STOCK },
   elderWorking: { src: px("3316337/pexels-photo-3316337.jpeg"), alt: "An elderly woman working under a makeshift tent in Egbado South, Nigeria", brief: STOCK },
 } satisfies Record<string, MediaSlot>;
 
 export const siteConfig = {
   name: "KINLEND",
+  /** From the Privacy Policy and Terms of Use. */
+  company: {
+    legalName: "KINLEND Financial Services Limited",
+    rc: "7465794",
+    registeredOffice: "9a Oki Lane, Mende, Maryland, Lagos",
+  },
   description:
     "Loans without collateral for Nigerian traders, artisans and farmers. A KinMaster who knows you vouches for you. Repay on any phone and get an SMS receipt every time.",
   // TODO: confirm domain (PRD open question 2)
@@ -69,12 +75,20 @@ export const siteConfig = {
    */
   portalUrl: process.env.NEXT_PUBLIC_KINMASTER_PORTAL_URL ?? "",
 
-  /** Fallback for forms when the lead endpoint is not configured. */
-  contact: { email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "" },
+  /**
+   * Contact details. Only filled-in values are shown, so nothing is invented.
+   * `email` is also the fallback for forms when the lead endpoint is down.
+   */
+  contact: {
+    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@kinlend.com",
+    phone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+2348161699842",
+    address: process.env.NEXT_PUBLIC_CONTACT_ADDRESS ?? "9a Oki Lane, Mende, Maryland, Lagos",
+    hours: process.env.NEXT_PUBLIC_CONTACT_HOURS ?? "",
+  },
 
   whatsapp: {
-    // International format, digits only. TODO: confirm the KINLEND business number.
-    number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "2340000000000",
+    // International format, digits only. Default is the number in the Privacy Policy and Terms.
+    number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "2348161699842",
     prefill: "Hello KINLEND, I would like to know how to get started.",
   },
 
@@ -116,7 +130,7 @@ export const siteConfig = {
    */
   media: {
     vouch: { ...photos.marketOgun },
-    kinmaster: { ...photos.elderWorking },
+    kinmaster: { ...photos.kinmaster },
     // Add `video: "/media/story.mp4"` here once a consented borrower video exists.
     story: { ...photos.marketAbuja },
   } as { vouch: MediaSlot; kinmaster: MediaSlot; story: MediaSlot },

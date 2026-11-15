@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { siteConfig } from "@/config/site";
 import { MotionProvider } from "@/components/motion/MotionProvider";
+import { CookieBanner } from "@/components/consent/CookieBanner";
 import "./globals.css";
 
 // One family keeps the font budget small for 3G. It is self-hosted by next/font
@@ -57,7 +58,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <MotionProvider>{children}</MotionProvider>
+        <MotionProvider>
+          {children}
+          <CookieBanner />
+        </MotionProvider>
       </body>
     </html>
   );

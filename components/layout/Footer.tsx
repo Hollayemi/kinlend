@@ -4,6 +4,7 @@ import { siteConfig, ussdDialHref, whatsappHref } from "@/config/site";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/ui/Logo";
 import { TrackedLink } from "@/components/ui/ButtonLink";
+import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton";
 
 const columns = [
   {
@@ -42,6 +43,7 @@ const columns = [
     ],
   },
 ];
+
 const year = new Date().getFullYear();
 
 export function Footer() {
@@ -51,7 +53,7 @@ export function Footer() {
       <Container>
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo keepDefault={true} />
+            <Logo keepDefault />
             <p className="mt-5 max-w-xs text-[0.9375rem] leading-relaxed text-neu-300">
               Community trust, made into credit. Loans without collateral, approved by people who know you.
             </p>
@@ -94,10 +96,13 @@ export function Footer() {
             <p key={d}>{d}</p>
           ))}
           <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-            <p>© {year} {siteConfig.name}. All rights reserved.</p>
+            <p>
+              © {year} {siteConfig.company.legalName}. RC {siteConfig.company.rc}. Registered office: {siteConfig.company.registeredOffice}.
+            </p>
             <p className="flex gap-5">
               <Link href={siteConfig.routes.privacy} className="hover:text-white">Privacy policy</Link>
-              <Link href={siteConfig.routes.terms} className="hover:text-white">Terms</Link>
+              <Link href={siteConfig.routes.terms} className="hover:text-white">Terms of use</Link>
+              <CookieSettingsButton className="hover:text-white" />
             </p>
           </div>
         </div>

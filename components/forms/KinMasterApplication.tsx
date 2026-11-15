@@ -7,6 +7,7 @@ import { submitLead } from "@/lib/leads";
 import { track } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import { buttonClasses } from "@/components/ui/button-styles";
+import { PrivacyLink } from "@/components/legal/PrivacyLink";
 import { CheckField, Honeypot, SelectField, TextAreaField, TextField } from "./fields";
 
 const STATES = ["Abia","Adamawa","Akwa Ibom","Anambra","Bauchi","Bayelsa","Benue","Borno","Cross River","Delta","Ebonyi","Edo","Ekiti","Enugu","FCT (Abuja)","Gombe","Imo","Jigawa","Kaduna","Kano","Katsina","Kebbi","Kogi","Kwara","Lagos","Nasarawa","Niger","Ogun","Ondo","Osun","Oyo","Plateau","Rivers","Sokoto","Taraba","Yobe","Zamfara"];
@@ -272,7 +273,7 @@ export function KinMasterApplication() {
               I understand that misconduct can lead to <strong>blacklisting</strong>.
             </CheckField>
             <CheckField name="consent" checked={v.consent} onChange={set("consent")} error={errors.consent}>
-              I agree that KINLEND may contact me and my references about this application. {siteConfig.compliance.ndpa}
+              I agree that KINLEND may contact me and my references about this application. {siteConfig.compliance.ndpa} See our <PrivacyLink />.
             </CheckField>
             <div className="border-t border-neu-200 pt-5">
               <CheckField name="franchise" checked={v.franchise} onChange={set("franchise")}>

@@ -26,6 +26,7 @@ const panelPosition: Record<Exclude<RevealPlacement, "inline">, string> = {
  *
  * Closes on Escape and on outside click. The "+" turns into "×".
  */
+
 export function RevealButton({
   label,
   icon,

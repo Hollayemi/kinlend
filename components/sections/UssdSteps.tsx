@@ -29,13 +29,13 @@ export function UssdSteps() {
           className="object-cover object-center"
         />
         {/* Brand wash — keeps the ter-900 identity even over a busy photo. */}
-        <div className="absolute inset-0 bg-ter-900/80" />
+        <div className="absolute inset-0 bg-ter-600/80" />
         {/* Vertical fade — darker at the edges, so copy sits on the darkest zone. */}
         <div className="absolute inset-0 bg-gradient-to-b from-ter-900/70 via-ter-900/50 to-ter-900/85" />
         {/* Corner glow — matches the accent color used in the code pill. */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(45,212,191,0.18),transparent_55%)]" />
         {/* Faint grid — 1px lines on a 56px pitch, very low opacity. */}
-        
+
       </div>
 
       <Container className="grid gap-14 lg:grid-cols-12 lg:gap-16">
@@ -60,7 +60,7 @@ export function UssdSteps() {
             className="grid gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/15 backdrop-blur-sm sm:grid-cols-2"
           >
             {ussdStages.map((s, i) => (
-              <StaggerItem as="li" key={s.title} className="bg-ter-900/85 p-6 backdrop-blur-sm">
+              <StaggerItem as="li" key={s.title} className="bg-ter-600/85 p-6 backdrop-blur-sm">
                 <span className="font-mono text-sm font-semibold text-ter-300">0{i + 1}</span>
                 <h3 className="mt-3 text-xl font-bold">{s.title}</h3>
                 <p className="mt-1.5 text-[0.9375rem] leading-relaxed text-white/75">
@@ -70,7 +70,7 @@ export function UssdSteps() {
             ))}
           </Stagger>
 
-          <Reveal className="mt-8 rounded-xl border border-white/15 bg-ter-900/60 p-5 backdrop-blur-sm">
+          <Reveal className="mt-8 rounded-xl border border-white/15 bg-ter-600/60 p-5 backdrop-blur-sm">
             <p className="text-[0.9375rem] leading-relaxed text-white/85">
               <strong className="font-semibold text-white">
                 Only vetted borrowers can transact.

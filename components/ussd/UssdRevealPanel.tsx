@@ -29,7 +29,7 @@ export function UssdRevealPanel({ source }: { source: string }) {
   };
 
   return (
-    <div>
+    <div className="z-50">
       <p className="text-sm font-medium text-neu-600">Dial this on any phone</p>
       <UssdCodeLoader size="lg" loop={false} className="mt-2" />
 

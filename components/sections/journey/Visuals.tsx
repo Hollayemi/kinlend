@@ -40,7 +40,7 @@ export function ApplyVisual() {
 export function ReceiveVisual() {
   return (
     <div className={cn(panel, "bg-ter-50")}>
-      <div className="w-full max-w-xs rounded-2xl bg-ter-900 p-6 text-white shadow-pop">
+      <div className="w-full max-w-xs rounded-2xl bg-ter-600 p-6 text-white shadow-pop">
         <p className="eyebrow text-ter-300">KinPay</p>
         <p className="mt-6 text-sm text-white/70">Loan sent to your wallet</p>
         <p className="mt-1 text-4xl font-extrabold tabular-nums">{naira(demo.amount + demo.balance)}</p>
@@ -56,7 +56,7 @@ export function ReceiveVisual() {
 
 export function RepayVisual() {
   return (
-    <div className={cn(panel, "bg-ter-900 text-white")}>
+    <div className={cn(panel, "bg-ter-600 text-white")}>
       <div className="flex flex-col items-start gap-5">
         <p className="text-sm font-medium text-white/70">Dial on any phone</p>
         <UssdCodeLoader size="xl" tone="light" />

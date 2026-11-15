@@ -5,7 +5,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 
 export function Safeguards() {
   return (
-    <section id="safeguards" className="scroll-mt-24 bg-ter-900 py-20 text-white lg:py-28">
+    <section id="safeguards" className="scroll-mt-24 bg-ter-600 py-20 text-white lg:py-28">
       <Container>
         <SectionHeading
           tone="ter"

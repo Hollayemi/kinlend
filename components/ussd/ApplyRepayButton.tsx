@@ -16,7 +16,6 @@ export function ApplyRepayButton({
   placement?: RevealPlacement;
   size?: ButtonSize;
   variant?: ButtonVariant;
-  /** Where the button sits; sent with the tracking event. */
   source: string;
   className?: string;
 }) {

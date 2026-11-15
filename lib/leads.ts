@@ -1,4 +1,4 @@
-export type LeadType = "investor" | "partner" | "kinmaster_application";
+export type LeadType = "investor" | "partner" | "kinmaster_application" | "contact";
 
 /** "sent" = the server accepted it. "unavailable" = no lead endpoint is configured (or unreachable). */
 export type LeadResult = "sent" | "unavailable" | "error";

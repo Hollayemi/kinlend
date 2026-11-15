@@ -25,7 +25,7 @@ function useConstrainedNetwork() {
 const fallbackTone = {
   pri: "bg-pri-900",
   sec: "bg-sec-900",
-  ter: "bg-ter-900",
+  ter: "bg-ter-600",
 } as const;
 
 /**
@@ -73,7 +73,7 @@ export function Media({
   useEffect(() => {
     const el = video.current;
     if (!el) return;
-    if (inView) el.play().catch(() => {});
+    if (inView) el.play().catch(() => { });
     else el.pause();
   }, [inView, armed]);
 

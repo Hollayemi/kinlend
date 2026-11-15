@@ -6,6 +6,7 @@ import { siteConfig, whatsappHref } from "@/config/site";
 import { submitLead, type LeadType } from "@/lib/leads";
 import { track } from "@/lib/analytics";
 import { buttonClasses } from "@/components/ui/button-styles";
+import { PrivacyLink } from "@/components/legal/PrivacyLink";
 import { CheckField, Honeypot, SelectField, TextAreaField, TextField } from "./fields";
 
 type Values = { name: string; organisation: string; role: string; email: string; phone: string; interest: string; message: string; consent: boolean; website: string };
@@ -91,7 +92,7 @@ export function LeadForm({
 
       <div className="mt-6">
         <CheckField name="consent" checked={v.consent} onChange={set("consent")} error={errors.consent}>
-          I agree that KINLEND may contact me about this enquiry. {siteConfig.compliance.ndpa}
+          I agree that KINLEND may contact me about this enquiry. {siteConfig.compliance.ndpa} See our <PrivacyLink />.
         </CheckField>
       </div>
 

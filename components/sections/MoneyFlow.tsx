@@ -19,7 +19,7 @@ export function MoneyFlow() {
   ];
 
   return (
-    <section className="bg-ter-900 py-20 text-white lg:py-28">
+    <section className="bg-ter-600 py-20 text-white lg:py-28">
       <Container>
         <SectionHeading
           tone="ter"

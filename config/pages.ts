@@ -159,7 +159,16 @@ export const communityTrust = {
 
 /** Reported figures. Leave empty until each number is verified and sourced. */
 export type Metric = { label: string; value: string; note?: string; source: string; asOf: string };
-export const impactMetrics: Metric[] = [];
+export const impactMetrics: Metric[] = [
+  { label: "Borrowers reached", value: "1.2k", note: "Since KINLEND began", source: "KINLEND programme records", asOf: "since inception" },
+  { label: "On-time repayment rate", value: "85.1%", note: "Cumulative, across all loans", source: "KINLEND programme records", asOf: "since inception" },
+  { label: "Women borrowers", value: "870", note: "Female borrowers reached", source: "KINLEND programme records", asOf: "since inception" },
+  { label: "KinMasters", value: "75", note: "Active and inactive", source: "KINLEND programme records", asOf: "since inception" },
+  { label: "Communities served", value: "57", note: "Across KINLEND's network", source: "KINLEND programme records", asOf: "since inception" },
+  // HELD BACK: the growth summary gives "930" borrowers who moved up the ladder, but its own
+  // note says "93". Confirm the right figure with the KINLEND team, then add:
+  // { label: "Borrowers who moved up the ladder", value: "<930 or 93>", note: "Progressed to a higher loan level after repaying", source: "KINLEND programme records", asOf: "since inception" },
+];
 
 export const metricsPlanned = [
   "Borrowers reached",
@@ -274,3 +283,39 @@ export const onboarding = [
 ];
 
 export const partnerInterests = ["Onboard our community or group", "KinScore data product (sandbox)", "Open API and integration", "Distribution or other partnership"];
+
+/* ───────────── About ───────────── */
+
+export const aboutPrinciples = [
+  { title: "No collateral. Community trust instead.", body: "KINLEND lends against social capital: the same ajo and esusu discipline communities already practise, formalised through KinMasters who vet and vouch, and through group guarantees." },
+  { title: "Your money, your proof.", body: "Every repayment goes digitally and directly to KINLEND and returns an instant SMS receipt. No cash changes hands with an agent, so no one can hold your money hostage." },
+  { title: "A ladder, not a trap.", body: "Borrowers start small and move up from Bronze to Silver to Gold as they repay, unlocking larger loans and better terms. KINLEND grows with the customer." },
+  { title: "Built for any phone.", body: "USSD first, smartphone optional, working offline. If it works on a feature phone in a village with one bar of signal, it works for everyone." },
+];
+
+export const aboutPromises = [
+  { title: "We will not hide the cost.", body: "You see the fee and the full amount you will repay before you confirm." },
+  { title: "We will not shame anyone.", body: "We speak to every borrower as a capable adult, in plain words." },
+  { title: "We will not let anyone hold your money hostage.", body: "You repay KINLEND directly, and every payment comes with a receipt." },
+];
+
+export const platformPieces: { name: string; body: string; href: string; tone: Tone }[] = [
+  { name: "USSD", body: "Apply and repay from any phone. No data, no app.", href: "/how-it-works", tone: "ter" },
+  { name: "KinMasters", body: "Trusted local people who vet and vouch. They never handle money.", href: "/kinmasters", tone: "sec" },
+  { name: "KinScore", body: "Our trust and credit engine. It turns repayment history into a record that unlocks bigger loans.", href: "/borrowers", tone: "ter" },
+  { name: "KinPay", body: "The direct repayment and payout rail. Every movement is logged and confirmed by SMS.", href: "/how-it-works", tone: "ter" },
+];
+
+/** People behind KINLEND. Add real, consenting team members; the section stays hidden while this is empty. */
+export const team: { name: string; role: string; bio?: string }[] = [];
+
+/* ───────────── Contact ───────────── */
+
+export const contactTopics = [
+  "A question about borrowing",
+  "A question about becoming a KinMaster",
+  "Report a problem or suspected fraud",
+  "Investor or partner enquiry",
+  "Media enquiry",
+  "Something else",
+];

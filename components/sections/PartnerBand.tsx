@@ -6,7 +6,7 @@ import { Reveal } from "@/components/motion/Reveal";
 
 export function PartnerBand() {
   return (
-    <section className="bg-ter-900 py-16 text-white lg:py-20">
+    <section className="bg-ter-600 py-16 text-white lg:py-20">
       <Container className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
         <Reveal>
           <p className="eyebrow text-ter-300">For investors and partners</p>

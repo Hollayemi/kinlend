@@ -35,7 +35,7 @@ function Gauge() {
 
 export function KinScoreExplainer() {
   return (
-    <section className="bg-ter-900 py-20 text-white lg:py-28">
+    <section className="bg-ter-600 py-20 text-white lg:py-28">
       <Container className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-7">
           <SectionHeading

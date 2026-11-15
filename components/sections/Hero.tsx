@@ -57,7 +57,7 @@ export function Hero() {
           </p>
 
           {/* Audience chips — pulls the "who it's for" out of the eyebrow. */}
-          <ul
+          {/* <ul
             aria-label="Built for"
             className="mt-6 flex flex-wrap items-center gap-2 animate-fade-up"
             style={{ "--d": "700ms" } as React.CSSProperties}
@@ -70,7 +70,7 @@ export function Hero() {
                 {label}
               </li>
             ))}
-          </ul>
+          </ul> */}
 
           <div
             className="mt-9 flex animate-fade-up flex-col gap-3 sm:flex-row sm:items-center"
@@ -79,6 +79,7 @@ export function Hero() {
             <ApplyRepayButton
               placement="bottom-start"
               size="lg"
+              className="w-full sm:w-auto"
               variant="onDark"
               source="hero"
             />
@@ -110,15 +111,7 @@ export function Hero() {
             </span>
           </a>
 
-          {/* Scroll cue — only on mobile where the phone sits below. */}
-          <div
-            aria-hidden
-            className="mt-10 flex items-center gap-2 text-xs text-white/60 lg:hidden animate-fade-up"
-            style={{ "--d": "1100ms" } as React.CSSProperties}
-          >
-            <ChevronDown className="h-4 w-4 animate-bounce" />
-            Scroll to see it work
-          </div>
+         
         </div>
 
         {/* ── phone column ──────────────────────────────────────────── */}
