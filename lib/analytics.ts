@@ -9,6 +9,7 @@ import { hasAnalyticsConsent } from "./consent";
  * Never put PII in props.
  */
 export type TrackEvent =
+  | "download_application_form_click"
   | "ussd_code_reveal"
   | "ussd_tap_to_dial"
   | "ussd_code_copy"

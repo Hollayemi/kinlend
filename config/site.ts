@@ -103,6 +103,8 @@ export const siteConfig = {
     { label: "Partners & investors", href: "/partners" },
   ],
 
+  applicationForm: "/form/kinlend Loan.pdf",
+
   /** Routes for pages that are not built yet. They will 404 until each page ships. */
   routes: {
     findKinMaster: "/find-a-kinmaster",

@@ -168,14 +168,14 @@ export function LegalDocument({ doc }: { doc: LegalDoc }) {
                     {s.title}
                   </h2>
 
-                  {s.summary && (
+                  {/* {s.summary && (
                     <aside className="mt-4 rounded-xl border border-pri-600 bg-pri-50 p-4 sm:mt-5 sm:p-5">
                       <p className="eyebrow text-pri-800">In short</p>
                       <p className="mt-1.5 text-[1rem] leading-relaxed text-pri-900 sm:text-[1.0625rem]">
                         {inline(s.summary)}
                       </p>
                     </aside>
-                  )}
+                  )} */}
 
                   <div className="mt-5 space-y-4 text-[1rem] leading-[1.7] text-neu-700 break-words sm:mt-6 sm:text-[1.0625rem]">
                     {s.blocks.map((b, i) => (

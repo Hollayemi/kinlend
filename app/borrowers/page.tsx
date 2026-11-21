@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MapPin } from "lucide-react";
+import { Download, MapPin } from "lucide-react";
 import { photos, siteConfig } from "@/config/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { PageHero } from "@/components/ui/PageHero";
@@ -35,6 +35,11 @@ export default function BorrowersPage() {
         <ButtonLink href={siteConfig.routes.findKinMaster} variant="onDarkOutline" size="lg" event="find_kinmaster_click" eventProps={{ location: "borrowers-hero" }}>
           <MapPin className="h-4 w-4" />
           Find a KinMaster
+        </ButtonLink>
+
+        <ButtonLink href={siteConfig.applicationForm} variant="onDarkOutline" size="lg" event="download_application_form_click" eventProps={{ location: "borrowers-hero" }}>
+          <Download className="h-4 w-4" />
+          Download Application Form
         </ButtonLink>
       </PageHero>
 
