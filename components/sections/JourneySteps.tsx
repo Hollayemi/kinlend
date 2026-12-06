@@ -5,26 +5,29 @@ import { cn } from "@/lib/cn";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/motion/Reveal";
-import { ApplyVisual, LadderVisual, ReceiptVisual, ReceiveVisual, RepayVisual, VouchVisual } from "./journey/Visuals";
+import { ApplyVisual, BankVisual, EnrolVisual, HelpVisual, ReleaseVisual, RepayVisual, ReviewVisual, UssdVisual, VouchVisual } from "./journey/Visuals";
 
 const visuals: Record<(typeof journey)[number]["visual"], ReactNode> = {
-  vouch: <VouchVisual />,
   apply: <ApplyVisual />,
-  receive: <ReceiveVisual />,
+  vouch: <VouchVisual />,
+  enrol: <EnrolVisual />,
+  ussd: <UssdVisual />,
+  review: <ReviewVisual />,
+  release: <ReleaseVisual />,
+  bank: <BankVisual />,
   repay: <RepayVisual />,
-  receipt: <ReceiptVisual />,
-  ladder: <LadderVisual />,
+  help: <HelpVisual />,
 };
 
-/** The six-step borrower journey, alternating text and illustration. */
+/** The nine-stage KinPay process, alternating text and illustration. */
 export function JourneySteps() {
   return (
     <section id="journey" className="scroll-mt-24 bg-neu-50 py-20 lg:py-28">
       <Container>
         <SectionHeading
           eyebrow="The journey"
-          title="Six steps, from first conversation to a bigger loan."
-          body="Here is exactly what happens, who does what, and where your money goes at each step."
+          title="Nine stages, from KinMaster application to repayment and support."
+          body="KinMaster application, vetting, borrower enrolment, short-code access, loan request, review, payout preparation, release, bank payment, then repayment and support."
         />
 
         <ol className="mt-16 space-y-20 lg:space-y-28">

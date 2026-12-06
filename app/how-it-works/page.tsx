@@ -16,7 +16,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 export const metadata: Metadata = {
   title: "How it works",
   description:
-    "From a KinMaster's vouch to your first repayment and a bigger loan: the six steps of a KINLEND loan, who does what, and where your money goes.",
+    "How KinPay works: from a KinMaster application to a bank payment and repayment, who does what, and why no agent ever handles your money.",
   alternates: { canonical: "/how-it-works" },
 };
 
@@ -27,7 +27,7 @@ export default function HowItWorksPage() {
         eyebrow="How it works"
         title="A loan backed by people, not property."
         emphasis={["people"]}
-        lede="Six steps from the first conversation to a bigger loan. Here is exactly what happens, who does what, and where your money goes."
+        lede="A KinMaster is vetted and approved, then enrols borrowers face to face. Operations reviews, Account prepares, Management releases, and funds go straight to the borrower's bank account."
         photo={photos.marketJos}
       >
         <ApplyRepayButton variant="onDark" size="lg" source="how-it-works-hero" />

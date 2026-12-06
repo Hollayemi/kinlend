@@ -1,21 +1,17 @@
 import { Fragment } from "react";
 import { ArrowRight, ArrowDown, X } from "lucide-react";
-import { siteConfig } from "@/config/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 
-// Only name channels that are live, so the page never over-promises (PRD section 16).
-const live = siteConfig.channels.filter((c) => c.status === "live").map((c) => c.name);
-const channels = live.join(" · ") + (live.length < siteConfig.channels.length ? " and more as they open" : "");
 
 /** Where repayments go, drawn as a simple left-to-right flow (stacks on phones). */
 export function MoneyFlow() {
   const nodes = [
-    { label: "You", sub: "Repay with your phone" },
-    { label: "A KINLEND channel", sub: channels },
-    { label: "KINLEND", sub: "Receives the money directly" },
-    { label: "SMS receipt", sub: "Back to you, straight away" },
+    { label: "KINLEND", sub: "Releases the loan after review, preparation and a second signature" },
+    { label: "Your bank account", sub: "Loan funds go straight to your own validated account" },
+    { label: "Direct debit or virtual account", sub: "Repayments return through KINLEND's designated channels" },
+    { label: "SMS", sub: "To you and your KinMaster, as a shared record" },
   ];
 
   return (
@@ -25,8 +21,8 @@ export function MoneyFlow() {
           tone="ter"
           onDark
           eyebrow="Where your money goes"
-          title="Never through an agent's hands."
-          body="Every repayment goes digitally and directly to KINLEND. That is how you stay protected, and how every payment is on record."
+          title="No agent handles your money."
+          body="Loan funds go from KINLEND to the borrower's own bank account. Repayments return through designated payment channels. That is the rule throughout."
         />
 
         <Stagger as="ol" gap={0.12} className="mt-14 grid items-stretch gap-3 lg:grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr]">
@@ -51,7 +47,7 @@ export function MoneyFlow() {
             <X className="h-4 w-4" />
           </span>
           <p className="text-[0.9375rem] leading-relaxed text-white/85">
-            <strong className="font-semibold text-white">Not in the picture: an agent's pocket.</strong> A KinMaster vets and vouches. They never collect, hold or pass on your repayment.
+            <strong className="font-semibold text-white">Not in the picture: an agent's pocket.</strong> A KinMaster provides the relationship and in-person verification. KINLEND keeps the lending and payment decisions. A KinMaster who handles cash breaches the agreement.
           </p>
         </Reveal>
       </Container>

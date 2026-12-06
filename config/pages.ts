@@ -11,86 +11,110 @@ export const actorTone: Record<Actor, Tone> = { You: "pri", KinMaster: "sec", KI
 
 /* ───────────── How it works ───────────── */
 
-export const journey: { n: string; title: string; body: string; actors: { who: Actor; what: string }[]; visual: "vouch" | "apply" | "receive" | "repay" | "receipt" | "ladder" }[] = [
+export type JourneyVisual = "apply" | "vouch" | "enrol" | "ussd" | "release" | "bank" | "repay" | "help" | "review";
+
+export const journey: { n: string; title: string; body: string; actors: { who: Actor; what: string }[]; visual: JourneyVisual }[] = [
   {
     n: "01",
-    title: "Get vouched",
-    body: "A KinMaster from your own community meets you where you work. They check that you are who you say you are, that your business is real, and that people trust you. If they are satisfied, they put their name behind you.",
+    title: "Apply to become a KinMaster",
+    body: "The applicant chooses Become a KinMaster and gives personal details, NIN, BVN, phone number, home and work addresses, bank details, a community name, their own guarantor and a passport photograph. A membership fee of NGN 3,000 applies, and it is non-refundable if the application is declined. Operations checks the application, with feedback within 24 hours.",
     actors: [
-      { who: "You", what: "Meet your KinMaster and answer their questions." },
-      { who: "KinMaster", what: "Vets you in person and vouches for you." },
-      { who: "KINLEND", what: "Reviews the vetting and approves you." },
-    ],
-    visual: "vouch",
-  },
-  {
-    n: "02",
-    title: "Apply from your phone",
-    body: "Once you are approved, dial the code and choose “Apply for a loan”. It works on any phone, with no data and no app. If you are not approved yet, the menu sends you back to a KinMaster.",
-    actors: [
-      { who: "You", what: "Dial the code and choose apply." },
-      { who: "KINLEND", what: "Checks you are approved before anything moves." },
+      { who: "KinMaster", what: "Completes the application and names a guarantor." },
+      { who: "KINLEND", what: "Operations checks the application." },
     ],
     visual: "apply",
   },
   {
-    n: "03",
-    title: "Receive your loan",
-    body: "Your loan is sent to your own vetted wallet through KinPay. Every movement of money is logged with a time stamp and confirmed to you by SMS.",
+    n: "02",
+    title: "Vet and approve the KinMaster",
+    body: "The KinMaster is captured, vetted and approved, with two different people involved. This makes them the registered agent who vouches for borrowers in the community. An application still awaiting checks or approval has not completed this stage. Questions go to Operations on 0700 546 6729.",
     actors: [
-      { who: "KINLEND", what: "Sends the loan to your wallet." },
-      { who: "You", what: "Receive an SMS confirming it." },
+      { who: "KINLEND", what: "Compliance vets, and a second person approves." },
+      { who: "KinMaster", what: "Becomes the registered agent for the community." },
     ],
-    visual: "receive",
+    visual: "vouch",
+  },
+  {
+    n: "03",
+    title: "Enrol the borrower in person",
+    body: "The registered KinMaster meets the borrower (the kinsman) and captures bank details and identity documents. KinLend approves the borrower and puts their phone number on the whitelist, the list of numbers allowed to use the short code. Until then there is no short-code access. If a borrower cannot get in, first check they are using the number the KinMaster enrolled.",
+    actors: [
+      { who: "You", what: "Meet your KinMaster and share your bank details and ID." },
+      { who: "KinMaster", what: "Enrols you face to face and vouches for you." },
+      { who: "KINLEND", what: "Approves you and registers your phone number." },
+    ],
+    visual: "enrol",
   },
   {
     n: "04",
-    title: "Repay, straight to KINLEND",
-    body: "Dial the code, choose “Repay a loan”, enter your loan reference and the amount, then confirm. The money goes directly to KINLEND, never through an agent.",
+    title: "Request a loan on the short code",
+    body: "Dial *347*206# from your registered phone and choose Request Loan. Enter the amount, then confirm with your four-digit KinPin. The request goes straight to KinLend, not through the agent. Three wrong KinPin attempts lock the account temporarily. The site sets out no KinPin recovery process, so unresolved access problems go to Support.",
     actors: [
-      { who: "You", what: "Repay by USSD, or by another channel as it opens." },
-      { who: "KinMaster", what: "Never touches your repayment." },
+      { who: "You", what: "Dial from your registered phone and confirm with your KinPin." },
+      { who: "KinMaster", what: "Does not approve the loan. An introduction is not an approval." },
+    ],
+    visual: "ussd",
+  },
+  {
+    n: "05",
+    title: "Review and prepare the payout",
+    body: "Operations reviews the request. Then the Account team prepares the payout for release. These are separate steps. A request that has not completed both is not ready for Management to release.",
+    actors: [
+      { who: "KINLEND", what: "Operations reviews. Account prepares the payout (the payment maker)." },
+    ],
+    visual: "review",
+  },
+  {
+    n: "06",
+    title: "Management releases the payment",
+    body: "Management authorises release after the payout is prepared. A second signature is required, and the person who prepared the payment cannot be the one who releases it. Money never moves on one person's signature.",
+    actors: [
+      { who: "KINLEND", what: "Management gives the release authorisation." },
+    ],
+    visual: "release",
+  },
+  {
+    n: "07",
+    title: "Funds reach the borrower's bank account",
+    body: "The payment goes directly from KinLend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications. If a payout fails, Operations gives the first response and Credit handles failed payouts and refunds. The agent must never replace a bank payment with cash.",
+    actors: [
+      { who: "KINLEND", what: "Pays the borrower's own bank account directly." },
+      { who: "You", what: "Receive an SMS confirmation." },
+      { who: "KinMaster", what: "Receives an SMS too. Never handles the money." },
+    ],
+    visual: "bank",
+  },
+  {
+    n: "08",
+    title: "The borrower repays",
+    body: "Repayment runs through a direct debit mandate. A dedicated virtual account is the fallback if direct debit fails. If the borrower's bank does not support direct debit, they are put on the virtual-account path with extra reminders before and on the due date. Use Repay Loan and Check Balance on the short code. Credit handles recovery and unmatched money.",
+    actors: [
+      { who: "You", what: "Repay by direct debit or your virtual account." },
+      { who: "KINLEND", what: "Credit follows up on recovery and unmatched money." },
     ],
     visual: "repay",
   },
   {
-    n: "05",
-    title: "Keep your receipt",
-    body: "An SMS receipt arrives straight away. It shows what was received, what you still owe, and a reference you can quote. It is your proof.",
+    n: "09",
+    title: "Get help when progress stops",
+    body: "Borrowers choose Support on *347*206#. KinMasters call 0700 546 6729 for agent support and application enquiries. Operations is the first contact, and Credit handles payment exceptions and recovery. Questions about personal data go to dpo@kinlend.ng.",
     actors: [
-      { who: "KINLEND", what: "Sends a receipt for every payment." },
-      { who: "You", what: "Keep the SMS." },
+      { who: "You", what: "Choose Support on the short code." },
+      { who: "KinMaster", what: "Calls 0700 546 6729." },
+      { who: "KINLEND", what: "Operations responds first. Credit handles exceptions." },
     ],
-    visual: "receipt",
-  },
-  {
-    n: "06",
-    title: "Move up the ladder",
-    body: "Repay on time and your KinScore grows. A stronger KinScore unlocks larger loans and better terms, from Bronze to Silver to Gold.",
-    actors: [
-      { who: "You", what: "Repay on time, every time." },
-      { who: "KINLEND", what: "Builds your KinScore and raises your limit." },
-    ],
-    visual: "ladder",
+    visual: "help",
   },
 ];
 
-export const roles: { who: Actor; tag: string; items: string[] }[] = [
-  {
-    who: "You",
-    tag: "The borrower",
-    items: ["Tell your KinMaster the truth about your business.", "Repay on time, straight to KINLEND.", "Keep every SMS receipt.", "Never share your PIN with anyone."],
-  },
-  {
-    who: "KinMaster",
-    tag: "Your community vouch",
-    items: ["Meets you and vets you in person.", "Vouches for you to KINLEND.", "Stays close to the community and flags problems early.", "Never handles repayment money."],
-  },
-  {
-    who: "KINLEND",
-    tag: "The lender",
-    items: ["Approves borrowers after the KinMaster vets them.", "Sends your loan to your own wallet.", "Takes every repayment directly.", "Sends an SMS receipt and builds your KinScore."],
-  },
+export const roles: { who: string; tag: string; items: string[]; tone: Actor }[] = [
+  { who: "KinMaster", tag: "Field agent", tone: "KinMaster", items: ["Vouches for borrowers and enrols them in person.", "Handles no cash. Handling cash breaches the agreement."] },
+  { who: "Compliance", tag: "KinLend staff", tone: "KINLEND", items: ["Vets people.", "Gives the second signature described in the role guide."] },
+  { who: "Operations", tag: "KinLend staff", tone: "KINLEND", items: ["First review of loan requests.", "First response to support enquiries.", "Checks KinMaster applications."] },
+  { who: "Credit", tag: "KinLend staff", tone: "KINLEND", items: ["Failed payouts and unmatched money.", "Refunds and recovery."] },
+  { who: "Account", tag: "Payment maker", tone: "KINLEND", items: ["Prepares payouts. Preparing does not authorise payment."] },
+  { who: "Management", tag: "Release authority", tone: "KINLEND", items: ["Authorises the release of payments.", "Must be a different person from the preparer."] },
+  { who: "Super", tag: "Krestkore platform support", tone: "You", items: ["Platform support role.", "Makes no lending decisions."] },
 ];
 
 /* ───────────── For borrowers ───────────── */

@@ -26,22 +26,22 @@ export const promises = [
 export const steps: { n: string; title: string; body: string; tag: string; tone: Tone }[] = [
   {
     n: "1",
-    title: "Get vouched",
-    body: "Meet a KinMaster in your community. They know you, check you in person and stand behind you.",
+    title: "Get enrolled",
+    body: "A vetted KinMaster meets you in person and enrols you. KINLEND approves you and registers your phone number.",
     tag: "KinMaster",
     tone: "sec",
   },
   {
     n: "2",
-    title: "Apply and receive",
-    body: "Once KINLEND approves you, apply from your phone. The loan goes to your own vetted wallet.",
+    title: "Request and receive",
+    body: "Dial the short code and request a loan with your KinPin. Operations reviews, Account prepares, Management releases. Funds go straight to your bank account.",
     tag: "KinPay",
     tone: "ter",
   },
   {
     n: "3",
-    title: "Repay and move up",
-    body: "Pay KINLEND directly and keep the SMS receipt. Repay on time and you unlock bigger loans.",
+    title: "Repay and get support",
+    body: "Repay by direct debit or a dedicated virtual account. You and your KinMaster get SMS notifications, and Support is on the menu.",
     tag: "KinScore",
     tone: "pri",
   },
@@ -49,10 +49,10 @@ export const steps: { n: string; title: string; body: string; tag: string; tone:
 
 /** Stages of the phone demo. {code} is replaced with the configured USSD code. */
 export const ussdStages = [
-  { title: "Dial the code", body: "Dial {code} on any phone. No app, no data, no smartphone." },
-  { title: "Choose apply or repay", body: "A welcome with your name appears. Pick what you need." },
-  { title: "Enter and confirm", body: "Your loan reference, the amount, then confirm. Nothing else." },
-  { title: "Keep your receipt", body: "An SMS receipt arrives straight away. Your repayment went directly to KINLEND." },
+  { title: "Dial the code", body: "Dial {code} from the phone number your KinMaster registered. No app, no data, no smartphone." },
+  { title: "Pick from the menu", body: "A welcome with your name appears: Request Loan, Repay Loan, Check Balance or Support." },
+  { title: "Enter and confirm", body: "For a loan, enter the amount and confirm with your four-digit KinPin. Three wrong attempts lock the account for a while." },
+  { title: "Get SMS updates", body: "You and your KinMaster are notified. Funds go straight to your bank account, never through an agent." },
 ] as const;
 
 /**
@@ -88,15 +88,15 @@ export const faqs = [
   },
   {
     q: "Who do I repay, and how do I know it arrived?",
-    a: "You repay KINLEND directly, through the repayment channels shown on this site. Every payment returns an SMS receipt straight away. A KinMaster never holds your repayment.",
+    a: "Repayment runs through a direct debit mandate, or a dedicated virtual account if direct debit fails or your bank does not support it. You and your KinMaster get SMS notifications. A KinMaster never handles your money.",
   },
   {
     q: "Do I need a smartphone or data?",
-    a: "No. Dial {{ussd}} on any phone. Choose apply or repay, enter your details, confirm, and your receipt arrives by SMS.",
+    a: "No. Dial {{ussd}} from the phone number your KinMaster registered. Choose Request Loan, Repay Loan, Check Balance or Support. A loan request is confirmed with your four-digit KinPin.",
   },
   {
     q: "How do I get started?",
-    a: "Find a KinMaster near you. They meet you, vet you in person and put you forward. Once KINLEND approves you, you can apply and repay from your phone. If you dial before then, you will be pointed back to a KinMaster.",
+    a: "Find a KinMaster near you. They meet you, enrol you in person and capture your bank details and ID. Once KINLEND approves you and registers your phone number, you can use the short code. Your loan is then reviewed by Operations, prepared by Account and released by Management. Need help? KinMasters can call 0700 546 6729, and borrowers can choose Support on the short code.",
   },
   {
     q: "What will it cost?",
