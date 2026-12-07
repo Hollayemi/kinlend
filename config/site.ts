@@ -109,9 +109,9 @@ export const siteConfig = {
   routes: {
     findKinMaster: "/find-a-kinmaster",
     howItWorks: "/how-it-works",
-    becomeKinMaster: "/kinmasters/apply",
+    becomeKinMaster: "https://app.kinlend.com/",
     kinMasters: "/kinmasters",
-    kinMasterLogin: "/kinmasters/login",
+    kinMasterLogin: "https://app.kinlend.com/",
     impact: "/impact",
     partners: "/partners",
     investors: "/partners/investors",
