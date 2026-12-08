@@ -12,12 +12,14 @@ export function ApplyRepayButton({
   variant = "primary",
   source,
   className,
+  fullWidthOnMobile,
 }: {
   placement?: RevealPlacement;
   size?: ButtonSize;
   variant?: ButtonVariant;
   source: string;
   className?: string;
+  fullWidthOnMobile?: boolean;
 }) {
   return (
     <RevealButton
@@ -28,6 +30,7 @@ export function ApplyRepayButton({
       panelLabel="USSD code to apply or repay"
       onReveal={() => track("ussd_code_reveal", { source })}
       className={className}
+      fullWidthOnMobile={fullWidthOnMobile}
     >
       <UssdRevealPanel source={source} />
     </RevealButton>
