@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 
-function useScrolledPast(threshold = 200) {
+function useScrolledPast(threshold = 100) {
   const [past, setPast] = useState(false);
 
   useEffect(() => {
