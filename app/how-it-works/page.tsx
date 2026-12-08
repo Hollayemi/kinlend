@@ -30,7 +30,14 @@ export default function HowItWorksPage() {
         lede="A KinMaster is vetted and approved, then enrols borrowers face to face. Operations reviews, Account prepares, Management releases, and funds go straight to the borrower's bank account."
         photo={photos.marketJos}
       >
-        <ApplyRepayButton variant="onDark" size="lg" source="how-it-works-hero" />
+         <ApplyRepayButton
+              placement="top-start"
+              size="lg"
+              className="w-full sm:w-auto"
+              fullWidthOnMobile
+              variant="onDark"
+              source="hero"
+            />
         <ButtonLink href={siteConfig.routes.findKinMaster} variant="onDarkOutline" size="lg" event="find_kinmaster_click" eventProps={{ location: "how-it-works-hero" }}>
           <MapPin className="h-4 w-4" />
           Find a KinMaster

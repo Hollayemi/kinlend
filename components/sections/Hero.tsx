@@ -73,15 +73,6 @@ export function Hero() {
           </ul> */}
 
           <div
-<<<<<<< HEAD
-            className="mt-9 flex animate-fade-up flex-col gap-3 sm:flex-row sm:items-center"
-            style={{ "--d": "820ms" } as React.CSSProperties}
-          >
-            <ApplyRepayButton
-              placement="bottom-start"
-              size="lg"
-              className="w-full sm:w-auto"
-=======
             className="relative z-20 mt-9 flex animate-fade-up flex-col gap-3 sm:flex-row sm:items-center"
             style={{ "--d": "820ms" } as React.CSSProperties}
           >
@@ -90,7 +81,6 @@ export function Hero() {
               size="lg"
               className="w-full sm:w-auto"
               fullWidthOnMobile
->>>>>>> bd6b2a8408d86d417d22aca0c11046f5e00ce335
               variant="onDark"
               source="hero"
             />
