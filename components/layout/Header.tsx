@@ -37,7 +37,7 @@ export function Header() {
     >
       <Container className="flex h-16 items-center justify-between gap-6 lg:h-[4.5rem]">
         <Link href="/" aria-label="KINLEND home" className="rounded-md">
-          <Logo keepDefault={!solid} />
+          <Logo keepDefault={!solid} openNav={open} />
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">

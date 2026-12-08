@@ -49,9 +49,11 @@ export function LogoMark({ className, onDark = false }: { className?: string; on
 
 export function Logo({
   keepDefault = false,
+  openNav = false,
   className,
 }: {
   keepDefault?: boolean;
+  openNav?: boolean;
   className?: string;
 }) {
   const scrolledPast = useScrolledPast();
@@ -66,7 +68,8 @@ export function Logo({
         height={900}
         className={cn(
           "h-8 w-34 mt-2 transition-[filter] duration-300 ease-out",
-          inverted && "invert"
+          inverted && "invert",
+          openNav && "invert",
         )}
       />
     </span>
