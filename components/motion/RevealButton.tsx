@@ -40,6 +40,7 @@ export function RevealButton({
   defaultOpen = false,
   className,
   panelClassName,
+  fullWidthOnMobile = false,
 }: {
   label: ReactNode;
   icon?: ReactNode;
@@ -53,6 +54,8 @@ export function RevealButton({
   defaultOpen?: boolean;
   className?: string;
   panelClassName?: string;
+  /** Below `sm`, stretch the button and its panel to the width of the wrapper. */
+  fullWidthOnMobile?: boolean;
 }) {
   const [open, setOpen] = useState(defaultOpen);
   const id = useId();
@@ -96,7 +99,7 @@ export function RevealButton({
         onClick={toggle}
         whileTap={{ scale: 0.97 }}
         transition={spring.press}
-        className={buttonClasses({ variant, size })}
+        className={buttonClasses({ variant, size, className: fullWidthOnMobile ? "w-full sm:w-auto" : undefined })}
       >
         {icon}
         <span>{label}</span>
@@ -116,7 +119,11 @@ export function RevealButton({
             className={cn(
               inline
                 ? "overflow-hidden"
-                : cn("absolute z-50 w-[min(22rem,calc(100vw-2rem))] rounded-2xl border border-neu-200 bg-white p-5 text-neu-900 shadow-pop", panelPosition[placement]),
+                : cn(
+                    "absolute z-50 rounded-2xl border border-neu-200 bg-white p-5 text-neu-900 shadow-pop",
+                    fullWidthOnMobile ? "w-full sm:w-[22rem]" : "w-[min(22rem,calc(100vw-2rem))]",
+                    panelPosition[placement],
+                  ),
               panelClassName,
             )}
           >
