@@ -47,7 +47,7 @@ export default function HowItWorksPage() {
       <TrustBar />
       <JourneySteps />
       <MoneyFlow />
-      <Roles />
+      {/* <Roles /> */}
       <Ladder />
       <Faq />
       <FinalCta />
