@@ -44,7 +44,7 @@ function Stack({ title, rows, tone = "bg-ter-50" }: { title: string; rows: { lab
 }
 
 export function ApplyVisual() {
-  return <Stack title="KinMaster application" rows={[{ label: "Personal details, NIN, BVN", done: true }, { label: "Addresses and bank details", done: true }, { label: "Guarantor and passport photo", done: true }, { label: "Operations check", note: "Within 24 hours" }]} />;
+  return <Stack title="KinMaster application" rows={[{ label: "Personal details, NIN, BVN", done: true }, { label: "Addresses and bank details", done: true }, { label: "Guarantor and passport photo", done: true }, { label: "kinlend vets", note: "Within 24 hours" }]} />;
 }
 
 export function EnrolVisual() {

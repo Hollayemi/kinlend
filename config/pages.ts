@@ -27,7 +27,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "02",
     title: "Vet and approve the KinMaster",
-    body: "The KinMaster is captured, vetted and approved, this makes them the registered agent who vouches for borrowers in the community.",
+    body: "The KinMaster is captured, vetted and approved, this makes them the registered agent who vouches for borrowers in their community.",
     actors: [
       { who: "KINLEND", what: "Compliance vets, and a second person approves." },
       { who: "KinMaster", what: "Becomes the registered agent for the community." },
