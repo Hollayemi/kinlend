@@ -48,7 +48,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "04",
     title: "Request a loan on the short code",
-    body: "Dial *347*206# from your registered phone and choose Request Loan. Enter the amount, then confirm with your four-digit KinPin. The loan amount requestes is credited to your bank account in seconds.",
+    body: "Dial *347*206# from your registered phone and choose Request Loan. Enter the amount, then confirm with your four-digit KinPin. The loan amount requests is credited to your registered bank account in seconds.",
     actors: [
       { who: "You", what: "Dial from your registered phone and confirm with your KinPin." },
       { who: "KinMaster", what: "Does not approve the loan. An introduction is not an approval." },
@@ -57,24 +57,6 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   },
   {
     n: "05",
-    title: "Review and prepare the payout",
-    body: "Operations reviews the request. Then the Account team prepares the payout for release. These are separate steps. A request that has not completed both is not ready for Management to release.",
-    actors: [
-      { who: "KINLEND", what: "Operations reviews. Account prepares the payout (the payment maker)." },
-    ],
-    visual: "review",
-  },
-  {
-    n: "06",
-    title: "Management releases the payment",
-    body: "Management authorises release after the payout is prepared. A second signature is required, and the person who prepared the payment cannot be the one who releases it. Money never moves on one person's signature.",
-    actors: [
-      { who: "KINLEND", what: "Management gives the release authorisation." },
-    ],
-    visual: "release",
-  },
-  {
-    n: "07",
     title: "Funds reach the borrower's bank account",
     body: "The payment goes directly from KinLend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications. If a payout fails, Operations gives the first response and Credit handles failed payouts and refunds. The agent must never replace a bank payment with cash.",
     actors: [
@@ -85,7 +67,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
     visual: "bank",
   },
   {
-    n: "08",
+    n: "06",
     title: "The borrower repays",
     body: "Repayment runs through a direct debit mandate. A dedicated virtual account is the fallback if direct debit fails. If the borrower's bank does not support direct debit, they are put on the virtual-account path with extra reminders before and on the due date. Use Repay Loan and Check Balance on the short code. Credit handles recovery and unmatched money.",
     actors: [
@@ -95,7 +77,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
     visual: "repay",
   },
   {
-    n: "09",
+    n: "07",
     title: "Get help when progress stops",
     body: "Borrowers choose Support on *347*206#. KinMasters call 0700 546 6729 for agent support and application enquiries. Operations is the first contact, and Credit handles payment exceptions and recovery. Questions about personal data go to dpo@kinlend.ng.",
     actors: [
