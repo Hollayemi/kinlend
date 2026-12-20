@@ -37,7 +37,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "03",
     title: "Enrol the borrower in person",
-    body: "The registered KinMaster meets the borrower (the kinsman) and captures bank details and identity documents. KinLend approves the borrower and puts their phone number on the whitelist, the list of numbers allowed to use the short code. Until then there is no short-code access. If a borrower cannot get in, first check they are using the number the KinMaster enrolled.",
+    body: "The registered KinMaster meets the borrower (the kinsman) and captures bank details and identity documents. KinLend approves the borrower and the borrower can dial (*347*206#). Until then there is no short-code access. If a borrower cannot get in, first check they are using the number the KinMaster enrolled.",
     actors: [
       { who: "You", what: "Meet your KinMaster and share your bank details and ID." },
       { who: "KinMaster", what: "Enrols you face to face and vouches for you." },
