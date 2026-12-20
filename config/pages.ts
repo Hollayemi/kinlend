@@ -48,7 +48,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "04",
     title: "Request a loan on the short code",
-    body: "Dial *347*206# from your registered phone and choose Request Loan. Enter the amount, then confirm with your four-digit KinPin. The request goes straight to KinLend, not through the agent. Three wrong KinPin attempts lock the account temporarily. The site sets out no KinPin recovery process, so unresolved access problems go to Support.",
+    body: "Dial *347*206# from your registered phone and choose Request Loan. Enter the amount, then confirm with your four-digit KinPin. The loan amount requestes is credited to your bank account in seconds.",
     actors: [
       { who: "You", what: "Dial from your registered phone and confirm with your KinPin." },
       { who: "KinMaster", what: "Does not approve the loan. An introduction is not an approval." },

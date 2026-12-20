@@ -48,7 +48,7 @@ export function ApplyVisual() {
 }
 
 export function EnrolVisual() {
-  return <Stack title="Borrower enrolment" rows={[{ label: "Met in person", done: true }, { label: "Bank details and ID captured", done: true }, { label: "KinLend approval", done: true }, { label: "Borrower dials *347*206#", note: "Short code on" }]} />;
+  return <Stack title="Borrower enrolment" rows={[{ label: "Met in person", done: true }, { label: "Bank details and ID captured", done: true }, { label: "KinLend approval", done: true }, { label: "Borrower dials *347*206#", note: "The short code" }]} />;
 }
 
 export function UssdVisual() {
