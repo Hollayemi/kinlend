@@ -58,7 +58,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "05",
     title: "Funds reach the borrower's bank account",
-    body: "The payment goes directly from KinLend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications. If a payout fails, Operations gives the first response and Credit handles failed payouts and refunds. The agent must never replace a bank payment with cash.",
+    body: "The payment goes directly from KinLend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications on their phones.",
     actors: [
       { who: "KINLEND", what: "Pays the borrower's own bank account directly." },
       { who: "You", what: "Receive an SMS confirmation." },
