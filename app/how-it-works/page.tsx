@@ -27,7 +27,7 @@ export default function HowItWorksPage() {
         eyebrow="How it works"
         title="A loan backed by people, not property."
         emphasis={["people"]}
-        lede="A KinMaster is vetted and approved, then enrols borrowers face to face. Operations reviews, Account prepares, Management releases, and funds go straight to the borrower's bank account."
+        lede="A KinMaster is vetted and approved, then enrols borrowers face to face." //Operations reviews, Account prepares, Management releases, and funds go straight to the borrower's bank account.
         photo={photos.marketJos}
       >
          <ApplyRepayButton

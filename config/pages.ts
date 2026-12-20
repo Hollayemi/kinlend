@@ -17,7 +17,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "01",
     title: "Apply to become a KinMaster",
-    body: "The applicant chooses Become a KinMaster and gives personal details, NIN, BVN, phone number, home and work addresses, bank details, a community name, their own guarantor and a passport photograph. A membership fee of NGN 3,000 applies, and it is non-refundable if the application is declined. Operations checks the application, with feedback within 24 hours.",
+    body: "The applicant chooses to become a KinMaster and gives personal details, NIN, BVN, phone number, home and work addresses, bank details, a community name, their own guarantor and a passport photograph. A membership fee of NGN 3,000 applies, and it is non-refundable if the application is declined. Operations checks the application, with feedback within 24 hours.",
     actors: [
       { who: "KinMaster", what: "Completes the application and names a guarantor." },
       { who: "KINLEND", what: "Operations checks the application." },
@@ -27,7 +27,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "02",
     title: "Vet and approve the KinMaster",
-    body: "The KinMaster is captured, vetted and approved, with two different people involved. This makes them the registered agent who vouches for borrowers in the community. An application still awaiting checks or approval has not completed this stage. Questions go to Operations on 0700 546 6729.",
+    body: "The KinMaster is captured, vetted and approved, this makes them the registered agent who vouches for borrowers in the community.",
     actors: [
       { who: "KINLEND", what: "Compliance vets, and a second person approves." },
       { who: "KinMaster", what: "Becomes the registered agent for the community." },

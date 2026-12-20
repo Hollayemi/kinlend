@@ -38,7 +38,7 @@ export function JourneySteps() {
                 <h3 className="mt-2 text-[1.875rem] font-bold leading-tight text-neu-900 sm:text-[2.25rem]">{step.title}</h3>
                 <p className="mt-4 max-w-lg text-[1.0625rem] leading-relaxed text-neu-600">{step.body}</p>
 
-                <ul className="mt-6 divide-y divide-neu-200 border-y border-neu-200">
+                {/* <ul className="mt-6 divide-y divide-neu-200 border-y border-neu-200">
                   {step.actors.map((a) => (
                     <li key={a.who + a.what} className="flex items-baseline gap-4 py-3">
                       <span className="flex w-24 shrink-0 items-center gap-2 text-sm font-semibold text-neu-900">
@@ -48,7 +48,7 @@ export function JourneySteps() {
                       <span className="text-[0.9375rem] leading-relaxed text-neu-700">{a.what}</span>
                     </li>
                   ))}
-                </ul>
+                </ul> */}
               </Reveal>
 
               <Reveal direction={i % 2 === 1 ? "right" : "left"} className={cn("lg:col-span-6", i % 2 === 1 && "lg:order-1")}>
