@@ -37,7 +37,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "03",
     title: "Enrol the borrower in person",
-    body: "The registered KinMaster meets the borrower (the kinsman) and captures bank details and identity documents. KinLend approves the borrower and the borrower can dial (*347*206#).",
+    body: "The registered KinMaster meets the borrower (the kinsman) and captures bank details and identity documents. Kinlend approves the borrower and the borrower can dial (*347*206#).",
     actors: [
       { who: "You", what: "Meet your KinMaster and share your bank details and ID." },
       { who: "KinMaster", what: "Enrols you face to face and vouches for you." },
@@ -58,7 +58,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "05",
     title: "Funds reach the borrower's bank account",
-    body: "The payment goes directly from KinLend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications on their phones.",
+    body: "The payment goes directly from Kinlend into the borrower's own validated bank account. The borrower and the KinMaster both receive SMS notifications on their phones.",
     actors: [
       { who: "KINLEND", what: "Pays the borrower's own bank account directly." },
       { who: "You", what: "Receive an SMS confirmation." },
@@ -69,7 +69,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "06",
     title: "The borrower repays",
-    body: "Repayment runs through a direct debit mandate. A dedicated virtual account is the fallback if direct debit fails. If the borrower's bank does not support direct debit, they are put on the virtual-account path with extra reminders before and on the due date. Use Repay Loan and Check Balance on the short code. Credit handles recovery and unmatched money.",
+    body: "Repayment runs through a direct debit mandate. If the borrower's bank does not support direct debit, they are put on the virtual-account path with extra reminders before and on the due date. Use Repay Loan and Check Balance on the short code.",
     actors: [
       { who: "You", what: "Repay by direct debit or your virtual account." },
       { who: "KINLEND", what: "Credit follows up on recovery and unmatched money." },
@@ -79,7 +79,7 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
   {
     n: "07",
     title: "Get help when progress stops",
-    body: "Borrowers choose Support on *347*206#. KinMasters call 0700 546 6729 for agent support and application enquiries. Operations is the first contact, and Credit handles payment exceptions and recovery. Questions about personal data go to dpo@kinlend.ng.",
+    body: "Borrowers choose Support on *347*206#. KinMasters can either seek support on their portal or call 0700 546 6729 for agent support and application enquiries.",
     actors: [
       { who: "You", what: "Choose Support on the short code." },
       { who: "KinMaster", what: "Calls 0700 546 6729." },
@@ -91,9 +91,9 @@ export const journey: { n: string; title: string; body: string; actors: { who: A
 
 export const roles: { who: string; tag: string; items: string[]; tone: Actor }[] = [
   { who: "KinMaster", tag: "Field agent", tone: "KinMaster", items: ["Vouches for borrowers and enrols them in person.", "Handles no cash. Handling cash breaches the agreement."] },
-  { who: "Compliance", tag: "KinLend staff", tone: "KINLEND", items: ["Vets people.", "Gives the second signature described in the role guide."] },
-  { who: "Operations", tag: "KinLend staff", tone: "KINLEND", items: ["First review of loan requests.", "First response to support enquiries.", "Checks KinMaster applications."] },
-  { who: "Credit", tag: "KinLend staff", tone: "KINLEND", items: ["Failed payouts and unmatched money.", "Refunds and recovery."] },
+  { who: "Compliance", tag: "Kinlend staff", tone: "KINLEND", items: ["Vets people.", "Gives the second signature described in the role guide."] },
+  { who: "Operations", tag: "Kinlend staff", tone: "KINLEND", items: ["First review of loan requests.", "First response to support enquiries.", "Checks KinMaster applications."] },
+  { who: "Credit", tag: "Kinlend staff", tone: "KINLEND", items: ["Failed payouts and unmatched money.", "Refunds and recovery."] },
   { who: "Account", tag: "Payment maker", tone: "KINLEND", items: ["Prepares payouts. Preparing does not authorise payment."] },
   { who: "Management", tag: "Release authority", tone: "KINLEND", items: ["Authorises the release of payments.", "Must be a different person from the preparer."] },
   { who: "Super", tag: "Krestkore platform support", tone: "You", items: ["Platform support role.", "Makes no lending decisions."] },

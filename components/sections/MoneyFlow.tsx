@@ -8,7 +8,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 /** Where repayments go, drawn as a simple left-to-right flow (stacks on phones). */
 export function MoneyFlow() {
   const nodes = [
-    { label: "KINLEND", sub: "Releases the loan after review, preparation and a second signature" },
+    { label: "KINLEND", sub: "Releases the loan after it has been approved." },
     { label: "Your bank account", sub: "Loan funds go straight to your own validated account" },
     { label: "Direct debit or virtual account", sub: "Repayments return through KINLEND's designated channels" },
     { label: "SMS", sub: "To you and your KinMaster, as a shared record" },
@@ -42,14 +42,14 @@ export function MoneyFlow() {
           ))}
         </Stagger>
 
-        <Reveal className="mt-8 flex items-start gap-4 rounded-xl border border-dashed border-white/30 p-5">
+        {/* <Reveal className="mt-8 flex items-start gap-4 rounded-xl border border-dashed border-white/30 p-5">
           <span aria-hidden className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white/10">
             <X className="h-4 w-4" />
           </span>
           <p className="text-[0.9375rem] leading-relaxed text-white/85">
             <strong className="font-semibold text-white">Not in the picture: an agent's pocket.</strong> A KinMaster provides the relationship and in-person verification. KINLEND keeps the lending and payment decisions. A KinMaster who handles cash breaches the agreement.
           </p>
-        </Reveal>
+        </Reveal> */}
       </Container>
     </section>
   );

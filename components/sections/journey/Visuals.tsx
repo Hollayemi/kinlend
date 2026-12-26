@@ -48,7 +48,7 @@ export function ApplyVisual() {
 }
 
 export function EnrolVisual() {
-  return <Stack title="Borrower enrolment" rows={[{ label: "Met in person", done: true }, { label: "Bank details and ID captured", done: true }, { label: "KinLend approval", done: true }, { label: "Borrower dials *347*206#", note: "The short code" }]} />;
+  return <Stack title="Borrower enrolment" rows={[{ label: "Met in person", done: true }, { label: "Bank details and ID captured", done: true }, { label: "Kinlend approval", done: true }, { label: "Borrower dials *347*206#", note: "The short code" }]} />;
 }
 
 export function UssdVisual() {
@@ -83,7 +83,7 @@ export function BankVisual() {
       <div className="w-full max-w-xs rounded-2xl bg-ter-600 p-6 text-white shadow-pop">
         <p className="eyebrow text-ter-300">KinPay</p>
         <p className="mt-6 text-sm text-white/70">Paid to your validated bank account</p>
-        <p className="mt-1 text-2xl font-extrabold">KinLend to you, directly</p>
+        <p className="mt-1 text-2xl font-extrabold">Kinlend to you, directly</p>
         <div className="mt-6 flex items-center justify-between border-t border-white/15 pt-4 text-xs text-white/70">
           <span>No agent in between</span>
           <span className="inline-flex items-center gap-1.5 font-semibold text-white"><Check className="h-3.5 w-3.5" /> SMS to you and your KinMaster</span>
