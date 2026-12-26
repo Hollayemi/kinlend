@@ -39,7 +39,7 @@ export default function InvestorsPage() {
       <Safeguards />
       <ImpactMetrics eyebrow="Traction" title="Traction we can stand behind." />
       <SocialReturn />
-      <Direction />
+      {/* <Direction /> */}
       <DataProtection />
       <EnquirySection
         id="materials"

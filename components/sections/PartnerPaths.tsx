@@ -11,7 +11,7 @@ const paths = [
     title: "Back a model built on trust, with the controls to prove it.",
     body: "The thesis, the safeguards, the traction we can stand behind and how to request the investor materials.",
     href: siteConfig.routes.investors,
-    photo: photos.marketJos,
+    photo: photos.marketPakuro,
     tone: "ter" as const,
   },
   {
@@ -19,7 +19,7 @@ const paths = [
     title: "Bring your community, or build on KinScore.",
     body: "Onboard a whole savings group or association, or talk to us about the KinScore data product and an open API.",
     href: siteConfig.routes.cooperatives,
-    photo: photos.tailorMachine,
+    photo: photos.marketLagos,
     tone: "sec" as const,
   },
 ];

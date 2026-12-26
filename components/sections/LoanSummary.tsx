@@ -9,6 +9,34 @@ import { Reveal } from "@/components/motion/Reveal";
  * pricing (PRD 6.1). The card shows where each number will appear.
  */
 export function LoanSummary() {
+  //[ "Fee", "You receive", "Percentage", "You repay in total", "Length of loan", "Next payment due"]
+  const summary = [
+    {
+    label: "Fee",
+    value: "3,000",
+  },
+  {
+    label: "You receive",
+    value: "100,000",
+  },
+  {
+    label: "Interest (%)",
+    value: "6%",
+  },
+  {
+    label: "You repay in total",
+    value: "118,000",
+  },
+  {
+    label: "Length of loan",
+    value: "3 months",
+  },
+  {
+    label: "Next payment due",
+    value: "5th of June, 2026",
+  },
+]
+
   return (
     <section className="bg-white py-20 lg:py-28">
       <Container className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
@@ -39,10 +67,10 @@ export function LoanSummary() {
             <p className="eyebrow text-ter-700">Loan summary</p>
             <p className="mt-1 text-sm text-neu-600">Shown on your phone before you confirm</p>
             <dl className="mt-6 divide-y divide-neu-200 border-y border-neu-200">
-              {["You receive", "Fee", "You repay in total", "Length of loan", "Next payment due"].map((l) => (
-                <div key={l} className="flex items-center justify-between py-3.5">
-                  <dt className="text-[0.9375rem] text-neu-700">{l}</dt>
-                  <dd aria-label="Your figure appears here" className="font-mono text-lg font-semibold text-neu-400">- - -</dd>
+              {summary.map((item) => (
+                <div key={item.label} className="flex items-center justify-between py-3.5">
+                  <dt className="text-[0.9375rem] text-neu-700">{item.label}</dt>
+                  <dd aria-label="Your figure appears here" className="font-mono text-lg font-semibold text-neu-400">{item.value}</dd>
                 </div>
               ))}
             </dl>

@@ -27,7 +27,8 @@ export function ImpactMetrics({ eyebrow = "Traction", title = "Our results since
         <SectionHeading
           eyebrow={eyebrow}
           title={title}
-          body="Real figures from KINLEND's own records. Each one shows where it comes from and the period it covers."
+          // body="Real figures from KINLEND's own records. Each one shows where it comes from and the period it covers."
+
         />
 
         {has ? (
@@ -38,13 +39,13 @@ export function ImpactMetrics({ eyebrow = "Traction", title = "Our results since
                   <p className="text-sm font-semibold text-neu-700">{m.label}</p>
                   <p className="mt-3 text-[3.25rem] font-extrabold leading-none tabular-nums text-pri-700 lg:text-[3.75rem]">{m.value}</p>
                   {m.note && <p className="mt-3 text-sm text-neu-700">{m.note}</p>}
-                  <p className="mt-5 text-xs text-neu-600">Source: {m.source}, {m.asOf}.</p>
+                  {/* <p className="mt-5 text-xs text-neu-600">Source: {m.source}, {m.asOf}.</p> */}
                 </StaggerItem>
               ))}
             </Stagger>
-            <Reveal as="p" className="mt-5 max-w-2xl text-xs leading-relaxed text-neu-600">
+            {/* <Reveal as="p" className="mt-5 max-w-2xl text-xs leading-relaxed text-neu-600">
               Figures are taken from KINLEND&apos;s own records, are shown for the period stated, and may be unaudited.
-            </Reveal>
+            </Reveal> */}
           </>
         ) : (
           <>

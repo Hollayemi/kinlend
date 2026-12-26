@@ -27,9 +27,9 @@ export function Safeguards() {
           ))}
         </Stagger>
 
-        <Reveal as="p" className="mt-4 max-w-2xl text-[0.8125rem] leading-relaxed text-ter-200">
+        {/* <Reveal as="p" className="mt-4 max-w-2xl text-[0.8125rem] leading-relaxed text-ter-200">
           Some of these controls roll out in phases as the KINLEND platform is built.
-        </Reveal>
+        </Reveal> */}
       </Container>
     </section>
   );

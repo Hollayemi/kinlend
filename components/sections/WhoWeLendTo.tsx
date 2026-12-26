@@ -12,7 +12,7 @@ export function WhoWeLendTo() {
         <SectionHeading
           eyebrow="Who we lend to"
           title="People the formal system has overlooked."
-          body="You may not have a bank account, a credit file or anything to put up as security. You have something better: a reputation."
+          body="You may not have a bank account, a credit file or anything to put up as security. You have something better, A Reputation."
         />
 
         <Stagger as="ul" gap={0.12} className="mt-12 grid gap-4 md:grid-cols-3">

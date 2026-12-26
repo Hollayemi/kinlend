@@ -39,13 +39,15 @@ export const photos = {
   marketJos: { src: px("33624055/pexels-photo-33624055/free-photo-of-vibrant-african-market-scene-in-jos-nigeria.jpeg"), alt: "A vibrant open-air market in Jos, Nigeria", brief: STOCK },
   kinmaster: { src: "/images/kinmaster.jpeg", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
   marketPakuro: { src: "/images/trader1.webp", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
+  marketOndo: { src: "/images/trader3.webp", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
+  marketLagos: { src: "/images/trader4.webp", alt: "A market stall piled with fresh tomatoes in Pakuro, Nigeria", brief: STOCK },
   marketAbuja: { src: "/images/trader2.webp", alt: "A colourful vegetable stall and its vendor in Abuja, Nigeria", brief: STOCK },
   marketOgun: { src: "/images/kinlend6.jpeg", alt: "A cheerful vendor selling fresh peppers at a market in Ogun State, Nigeria", brief: STOCK },
   marketPortHarcourt: { src: "/images/kinlend4.jpeg", alt: "A lively vegetable market in Port Harcourt, Nigeria", brief: STOCK },
   tailorWorkshop: { src: "/images/showmaker.jpg", alt: "A tailor crafting garments in a workshop", brief: STOCK },
   tailorMachine: { src: "/images/trader3.webp", alt: "A tailor working at a sewing machine", brief: STOCK },
   farmerJos: { src: "/images/farmer.jpeg", alt: "A farmer tending a ripe wheat field near Jos, Nigeria", brief: STOCK },
-  ruralWoman: { src: "/images/rural1.webp", alt: "A smiling woman in rural Nigeria with a lush green background", brief: STOCK },
+  ruralWoman: { src: "/images/kinlend7.jpeg", alt: "A smiling woman in rural Nigeria with a lush green background", brief: STOCK },
   elderWorking: { src: px("3316337/pexels-photo-3316337.jpeg"), alt: "An elderly woman working under a makeshift tent in Egbado South, Nigeria", brief: STOCK },
 } satisfies Record<string, MediaSlot>;
 
@@ -157,10 +159,10 @@ export const siteConfig = {
    */
   channels: [
     { id: "ussd", name: "USSD short-code", note: "Works on any phone, with no data.", status: "live" },
-    { id: "momo", name: "Mobile money", note: "Pay from your mobile money wallet.", status: "soon" },
-    { id: "pos", name: "POS and agency banking", note: "Pay at a bank agent, straight to KINLEND.", status: "soon" },
-    { id: "bank", name: "Bank transfer", note: "Send to KINLEND's account from any bank.", status: "soon" },
-  ] as { id: string; name: string; note: string; status: "live" | "soon" }[],
+    { id: "momo", name: "Mobile money", note: "Pay from your mobile money app.", status: "live" },
+    { id: "pos", name: "POS and agency banking", note: "Pay at any POS agent, straight to KINLEND.", status: "live" },
+    { id: "bank", name: "Bank transfer", note: "Send to KINLEND's account from any bank.", status: "live" },
+  ] as { id: string; name: string; note: string; status: "live" | "live" }[],
 
   compliance: {
     ndpa: "We handle your data under the Nigeria Data Protection Act (NDPA) and ask for your consent first.",

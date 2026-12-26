@@ -77,7 +77,7 @@ export function KmStandards() {
           onDark
           eyebrow="The standards"
           title="Clear rules that protect honest KinMasters."
-          body="Every KinMaster keeps the same four standards. They are why borrowers trust you, and why KINLEND can trust the network."
+          body="Every KinMaster keeps the same four standards. They are why borrowers trust you."
         />
         <Stagger as="ol" gap={0.08} className="mt-12 grid gap-x-12 md:grid-cols-2">
           {kmStandards.map((s, i) => (

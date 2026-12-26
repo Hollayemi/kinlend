@@ -108,10 +108,11 @@ export const lendTo = [
 ] as const;
 
 export const beforeYouConfirm = [
-  "The amount you will receive",
   "The fee for the loan",
+  "The amount you will receive",
+  "The interest is calculated in percentage",
   "The full amount you will repay",
-  "How many weeks the loan runs",
+  "Duration of the loan",
   "When each repayment is due",
 ];
 
@@ -198,7 +199,7 @@ export const safeguards = [
 /* ───────────── KinMasters ───────────── */
 
 export const kmDuties = [
-  { title: "Know your people", body: "You already know who in your market keeps their word. Your standing is the asset." },
+  { title: "Know your people", body: "You already know who in your community/market keeps their word. Your standing is the asset." },
   { title: "Vet in person", body: "You meet each borrower where they work, check their business is real, and decide whether to vouch." },
   { title: "Stay close", body: "You stay in touch with the borrowers you vouched for and raise problems early." },
 ];
@@ -234,7 +235,7 @@ export const kmFaqs = [
   { q: "Who can apply?", a: "People with real standing in their community: a market union leader, a savings group chair, a respected elder or trader. You need two references who are not family." },
   { q: "How do I earn?", a: "Through tiered commissions on the loans you vouch for, plus bonuses and larger portfolio limits as you move from Bronze to Silver to Gold. Exact rates are set out in your agreement." },
   { q: "What is expected of me?", a: "You vet borrowers in person, keep the 72-hour accountability standard set out in your agreement, and never touch repayment money. Misconduct can lead to blacklisting." },
-  { q: "Is there a fee to become a KinMaster?", a: "Applying is free. The certified franchise track, when it opens, involves a refundable security bond. It is explained in full before you commit." },
+  { q: "Is there a fee to become a KinMaster?", a: "The certified franchise track, when it opens, involves a refundable security bond. It is explained in full before you commit." },
   { q: "How long does approval take?", a: "We confirm your application by message first. Timelines depend on vetting, and we will tell you what to expect at each step." },
 ];
 
@@ -242,8 +243,8 @@ export const kmFaqs = [
 
 export const thesis = [
   { tone: "pri" as Tone, title: "Community trust, used as collateral", body: "Social capital is the security. KinMasters vet and vouch, and group guarantees stand behind members. It is the ajo and esusu discipline, formalised." },
-  { tone: "ter" as Tone, title: "Repayment rails that cannot leak", body: "USSD-first and built for any phone. Money moves directly to KINLEND and every movement is time-stamped, receipted and reconciled." },
-  { tone: "sec" as Tone, title: "A data asset that compounds", body: "Every repayment builds a behavioural credit profile for borrowers and KinMasters: KinScore, a trust signal where credit files are thin." },
+  { tone: "ter" as Tone, title: "Repayment rails that cannot leak", body: "Money moves directly to KINLEND and every movement is time-stamped, receipted and reconciled." },
+  { tone: "sec" as Tone, title: "A data asset that compounds", body: "Every repayment builds a behavioural credit profile for borrowers and KinMasters: KinScore, a trust signal where credit scores are built." },
 ];
 
 export const modelAtAGlance = [
